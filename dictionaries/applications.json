@@ -1,0 +1,44 @@
+{
+  "first wall": [
+    "first wall",
+    "plasma facing component",
+    "plasma-facing material",
+    "PFC"
+  ],
+  "divertor": [
+    "divertor",
+    "divertor target",
+    "high heat flux component"
+  ],
+  "breeding blanket": [
+    "breeding blanket",
+    "blanket",
+    "tritium breeding blanket",
+    "TBM",
+    "test blanket module"
+  ],
+  "vacuum vessel": [
+    "vacuum vessel"
+  ],
+  "magnet system": [
+    "magnet",
+    "superconducting magnet",
+    "toroidal field coil",
+    "poloidal field coil"
+  ],
+  "shielding": [
+    "shielding",
+    "neutron shielding",
+    "radiation shielding"
+  ],
+  "structural material": [
+    "structural material",
+    "in-vessel component"
+  ],
+  "coolant system": [
+    "coolant",
+    "cooling system",
+    "helium cooling",
+    "water cooling"
+  ]
+}

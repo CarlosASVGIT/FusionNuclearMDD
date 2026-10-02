@@ -1,0 +1,99 @@
+{
+  "EUROFER97": [
+    "EUROFER97",
+    "EUROFER 97",
+    "EUROFER",
+    "RAFM steel",
+    "reduced activation ferritic martensitic steel",
+    "9Cr-WVTa steel"
+  ],
+  "ODS steel": [
+    "ODS steel",
+    "ODS-EUROFER",
+    "oxide dispersion strengthened steel",
+    "oxide dispersion strengthened ferritic steel"
+  ],
+  "F82H": [
+    "F82H",
+    "F82H steel"
+  ],
+  "tungsten": [
+    "tungsten",
+    "pure W",
+    "W-alloy",
+    "W alloy",
+    "tungsten alloy",
+    "wolfram"
+  ],
+  "SiC/SiC": [
+    "SiC/SiC",
+    "SiCf/SiC",
+    "SiC-SiC composite",
+    "silicon carbide composite",
+    "SiC fiber reinforced SiC"
+  ],
+  "vanadium alloy": [
+    "vanadium alloy",
+    "V-4Cr-4Ti",
+    "V alloy"
+  ],
+  "beryllium": [
+    "beryllium",
+    "Be"
+  ],
+  "CuCrZr": [
+    "CuCrZr",
+    "copper-chromium-zirconium",
+    "CuNiBe",
+    "copper alloy"
+  ],
+  "Pb-Li eutectic": [
+    "Pb-Li",
+    "Pb-16Li",
+    "Pb-15.7Li",
+    "lead-lithium",
+    "PbLi eutectic",
+    "liquid Pb-Li"
+  ],
+  "Li4SiO4": [
+    "Li4SiO4",
+    "lithium orthosilicate",
+    "Li4SiO4 pebbles"
+  ],
+  "Li2TiO3": [
+    "Li2TiO3",
+    "lithium titanate",
+    "Li2TiO3 pebbles"
+  ],
+  "austenitic stainless steel": [
+    "austenitic stainless steel",
+    "316L",
+    "316L(N)",
+    "AISI 316",
+    "type 316 stainless steel"
+  ],
+  "niobium alloy": [
+    "niobium alloy",
+    "Nb-1Zr",
+    "Nb alloy"
+  ],
+  "tantalum alloy": [
+    "tantalum alloy",
+    "Ta-8W-2Hf",
+    "Ta alloy"
+  ],
+  "molybdenum alloy": [
+    "molybdenum alloy",
+    "Mo alloy"
+  ],
+  "nickel superalloy": [
+    "nickel superalloy",
+    "Ni-based superalloy",
+    "nickel-based alloy"
+  ],
+  "flibe": [
+    "FLiBe",
+    "Li2BeF4",
+    "molten salt coolant"
+  ]
+}

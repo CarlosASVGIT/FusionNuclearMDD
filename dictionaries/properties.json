@@ -1,0 +1,18 @@
+{
+  "thermal conductivity": ["thermal conductivity", "heat conductivity"],
+  "tensile strength": ["tensile strength", "ultimate tensile strength", "yield strength", "yield stress"],
+  "creep strength": ["creep strength", "creep resistance", "creep rupture"],
+  "swelling": ["swelling", "void swelling", "irradiation swelling"],
+  "activation": ["low activation", "residual activation", "radioactivity", "activation level"],
+  "ductile-to-brittle transition temperature": ["ductile-to-brittle transition temperature", "DBTT", "ductile to brittle transition"],
+  "thermal expansion": ["thermal expansion", "coefficient of thermal expansion", "CTE"],
+  "corrosion resistance": ["corrosion resistance", "corrosion behavior", "compatibility with coolant"],
+  "radiation damage tolerance": ["radiation damage", "displacement damage", "displacements per atom", "dpa", "neutron irradiation damage"],
+  "hydrogen permeation": ["hydrogen permeation", "tritium permeation", "hydrogen retention", "tritium retention"],
+  "fracture toughness": ["fracture toughness"],
+  "hardness": ["hardness", "microhardness", "Vickers hardness"],
+  "melting point": ["melting point", "melting temperature"],
+  "thermal shock resistance": ["thermal shock resistance", "thermal fatigue"],
+  "density": ["density"],
+  "electrical resistivity": ["electrical resistivity", "electrical conductivity"]
+}
