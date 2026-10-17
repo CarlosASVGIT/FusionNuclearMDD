@@ -2,7 +2,7 @@
 inspect_headings.py
 
 Diagnóstico sobre data/processed/fulltext.json:
-  1. Los encabezados de sección más frecuentes en todo el corpus.
+  1. Los encabezados de sección más frecuentes en t0do el corpus.
   2. Los encabezados de cada paper que NO tiene sección Results detectada.
 
 Sirve para decidir qué palabras agregar a SECTION_KEYWORDS en fetch_fulltext.py.
@@ -32,11 +32,12 @@ def main():
     print(f"Con Results: {sum(1 for d in docs if d['results'])}")
     print(f"Con Conclusions: {sum(1 for d in docs if d['conclusions'])}\n")
 
+    # set(...) para contar cada encabezado una sola vez por documento
     counter = Counter()
     for d in docs:
-        counter.update(normalize(h) for h in d["all_headings"] if h)
+        counter.update({normalize(h) for h in d["all_headings"] if h})
 
-    print("== Encabezados más frecuentes ==")
+    print("== Encabezados más frecuentes (documentos que lo contienen) ==")
     for heading, n in counter.most_common(40):
         print(f"{n:3d}  {heading}")
 

@@ -1,3 +1,4 @@
 /src/data/raw/fulltext_xml/*.xml
 /src/data/processed/fulltext.json
 /src/data/processed/papers.json
+/src/data/processed/corpus.json
