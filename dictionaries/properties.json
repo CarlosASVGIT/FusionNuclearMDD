@@ -1,18 +1,131 @@
 {
-  "thermal conductivity": ["thermal conductivity", "heat conductivity"],
-  "tensile strength": ["tensile strength", "ultimate tensile strength", "yield strength", "yield stress"],
-  "creep strength": ["creep strength", "creep resistance", "creep rupture"],
-  "swelling": ["swelling", "void swelling", "irradiation swelling"],
-  "activation": ["low activation", "residual activation", "radioactivity", "activation level"],
-  "ductile-to-brittle transition temperature": ["ductile-to-brittle transition temperature", "DBTT", "ductile to brittle transition"],
-  "thermal expansion": ["thermal expansion", "coefficient of thermal expansion", "CTE"],
-  "corrosion resistance": ["corrosion resistance", "corrosion behavior", "compatibility with coolant"],
-  "radiation damage tolerance": ["radiation damage", "displacement damage", "displacements per atom", "dpa", "neutron irradiation damage"],
-  "hydrogen permeation": ["hydrogen permeation", "tritium permeation", "hydrogen retention", "tritium retention"],
-  "fracture toughness": ["fracture toughness"],
-  "hardness": ["hardness", "microhardness", "Vickers hardness"],
-  "melting point": ["melting point", "melting temperature"],
-  "thermal shock resistance": ["thermal shock resistance", "thermal fatigue"],
-  "density": ["density"],
-  "electrical resistivity": ["electrical resistivity", "electrical conductivity"]
+  "thermal conductivity": [
+    "thermal conductivity",
+    "heat conductivity",
+    "thermal diffusivity"
+  ],
+  "tensile strength": [
+    "tensile strength",
+    "ultimate tensile strength",
+    "UTS",
+    "yield strength",
+    "yield stress",
+    "YS"
+  ],
+  "creep strength": [
+    "creep strength",
+    "creep resistance",
+    "creep rupture",
+    "irradiation creep",
+    "thermal creep"
+  ],
+  "swelling": [
+    "swelling",
+    "void swelling",
+    "irradiation swelling",
+    "helium swelling",
+    "bubble formation"
+  ],
+  "embrittlement": [
+    "embrittlement",
+    "helium embrittlement",
+    "hydrogen embrittlement",
+    "radiation embrittlement",
+    "neutron embrittlement"
+  ],
+  "activation": [
+    "low activation",
+    "residual activation",
+    "radioactivity",
+    "activation level",
+    "low-activation",
+    "induced radioactivity",
+    "decay heat"
+  ],
+  "ductile-to-brittle transition temperature": [
+    "ductile-to-brittle transition temperature",
+    "DBTT",
+    "ductile to brittle transition",
+    "DBTT shift"
+  ],
+  "thermal expansion": [
+    "thermal expansion",
+    "coefficient of thermal expansion",
+    "CTE"
+  ],
+  "corrosion resistance": [
+    "corrosion resistance",
+    "corrosion behavior",
+    "compatibility with coolant",
+    "liquid metal corrosion",
+    "oxidation resistance"
+  ],
+  "radiation damage tolerance": [
+    "radiation damage",
+    "displacement damage",
+    "displacements per atom",
+    "dpa",
+    "neutron irradiation damage",
+    "irradiation damage",
+    "material damage"
+  ],
+  "tritium breeding performance": [
+    "tritium breeding ratio",
+    "TBR",
+    "tritium breeding",
+    "tritium self-sufficiency",
+    "breeding capability",
+    "6Li enrichment"
+  ],
+  "hydrogen and tritium retention": [
+    "hydrogen permeation",
+    "tritium permeation",
+    "hydrogen retention",
+    "tritium retention",
+    "tritium release",
+    "tritium inventory",
+    "hydrogen recycling"
+  ],
+  "erosion and sputtering": [
+    "erosion",
+    "chemical erosion",
+    "physical sputtering",
+    "sputtering yield",
+    "material degradation",
+    "degradation mechanism"
+  ],
+  "neutron shielding capability": [
+    "shielding capability",
+    "shielding performance",
+    "neutron attenuation",
+    "spectral shift",
+    "spectral softening",
+    "neutron reflection"
+  ],
+  "fracture toughness": [
+    "fracture toughness"
+  ],
+  "hardness": [
+    "hardness",
+    "microhardness",
+    "Vickers hardness"
+  ],
+  "melting point": [
+    "melting point",
+    "melting temperature",
+    "vapor pressure"
+  ],
+  "thermal shock resistance": [
+    "thermal shock resistance",
+    "thermal fatigue",
+    "high heat flux performance",
+    "heat flux capacity"
+  ],
+  "density": [
+    "density"
+  ],
+  "electrical resistivity": [
+    "electrical resistivity",
+    "electrical conductivity"
+  ]
 }

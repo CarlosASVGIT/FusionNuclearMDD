@@ -1,10 +1,87 @@
 {
-  "first wall": ["first wall", "plasma facing component", "plasma-facing material", "PFC"],
-  "divertor": ["divertor", "divertor target", "high heat flux component"],
-  "breeding blanket": ["breeding blanket", "blanket", "tritium breeding blanket", "TBM", "test blanket module"],
-  "vacuum vessel": ["vacuum vessel"],
-  "magnet system": ["magnet", "superconducting magnet", "toroidal field coil", "poloidal field coil"],
-  "shielding": ["shielding", "neutron shielding", "radiation shielding"],
-  "structural material": ["structural material", "in-vessel component"],
-  "coolant system": ["coolant", "cooling system", "helium cooling", "water cooling"]
+  "first wall": [
+    "first wall",
+    "FW",
+    "inboard first wall",
+    "outboard first wall",
+    "plasma facing component",
+    "plasma-facing component",
+    "plasma facing material",
+    "plasma-facing material",
+    "plasma-facing materials",
+    "PFC",
+    "PFM",
+    "liquid wall",
+    "flowing FW",
+    "solid FW"
+  ],
+  "divertor": [
+    "divertor",
+    "divertor target",
+    "divertor cassette",
+    "high heat flux component",
+    "HHFC"
+  ],
+  "breeding blanket": [
+    "breeding blanket",
+    "blanket",
+    "tritium breeding blanket",
+    "TBM",
+    "test blanket module",
+    "inboard blanket",
+    "outboard blanket",
+    "solid blanket",
+    "liquid blanket",
+    "lithium lead blanket",
+    "HCLL",
+    "HCSB",
+    "HCPB",
+    "DCLL"
+  ],
+  "vacuum vessel": [
+    "vacuum vessel",
+    "VV",
+    "plasma chamber",
+    "fusion chamber",
+    "vacuum chamber"
+  ],
+  "magnet system": [
+    "magnet",
+    "superconducting magnet",
+    "toroidal field coil",
+    "TF coil",
+    "poloidal field coil",
+    "PF coil",
+    "central solenoid",
+    "CS coil"
+  ],
+  "shielding": [
+    "shielding",
+    "shield",
+    "inboard shield",
+    "outboard shield",
+    "neutron shielding",
+    "radiation shielding"
+  ],
+  "neutron multiplier and reflector": [
+    "multiplier",
+    "neutron multiplier",
+    "reflector",
+    "neutron reflector"
+  ],
+  "structural material": [
+    "structural material",
+    "structural components",
+    "in-vessel component",
+    "in-vessel components"
+  ],
+  "coolant system": [
+    "coolant",
+    "cooling system",
+    "helium cooling",
+    "helium-cooled",
+    "water cooling",
+    "water-cooled",
+    "liquid metal coolant"
+  ]
 }

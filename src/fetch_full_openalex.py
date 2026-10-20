@@ -40,6 +40,7 @@ SECTION_KEYWORDS = {
     "roadmap": ["status", "challenge", "advances in science"],
 }
 
+
 OPENALEX_KEY = "ZYHKyEbwwPr2lk4rEH8ioX"
 
 def api_key() -> str:
@@ -87,6 +88,19 @@ def download_xml(work_id: str, key: str) -> Path | None:
     return path
 
 
+def paragraph_text(p) -> str:
+    """
+    Texto de un párrafo TEI. GROBID suele marcar cada oración con <s>; si se unen
+    sin separador quedan pegadas ('materials.The'). Aquí se unen con un espacio.
+    """
+    sentences = p.findall("tei:s", TEI)
+    if sentences:
+        parts = ["".join(s.itertext()) for s in sentences]
+    else:
+        parts = ["".join(p.itertext())]
+    return " ".join(" ".join(part.split()) for part in parts if part.strip())
+
+
 def extract_sections(xml_path: Path) -> dict:
     """
     Lee el TEI y devuelve:
@@ -103,7 +117,7 @@ def extract_sections(xml_path: Path) -> dict:
         headings.append(title)
         title_low = title.lower()
 
-        paragraphs = [" ".join("".join(p.itertext()).split()) for p in div.findall("tei:p", TEI)]
+        paragraphs = [paragraph_text(p) for p in div.findall("tei:p", TEI)]
         text = " ".join(t for t in paragraphs if t)
 
         for name, keywords in SECTION_KEYWORDS.items():
