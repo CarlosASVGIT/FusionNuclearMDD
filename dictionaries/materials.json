@@ -2,6 +2,7 @@
   "EUROFER97": [
     "EUROFER97",
     "EUROFER 97",
+    "EUROFER-97",
     "EUROFER",
     "RAFM steel",
     "reduced activation ferritic martensitic steel",
@@ -11,41 +12,57 @@
     "ODS steel",
     "ODS-EUROFER",
     "oxide dispersion strengthened steel",
-    "oxide dispersion strengthened ferritic steel"
+    "oxide dispersion strengthened ferritic steel",
+    "14YWT",
+    "9YWT",
+    "ODS ferritic steel"
   ],
   "F82H": [
     "F82H",
-    "F82H steel"
+    "F82H steel",
+    "F82H-IEA"
   ],
   "tungsten": [
     "tungsten",
     "pure W",
     "W-alloy",
     "W alloy",
+    "W-based alloy",
     "tungsten alloy",
-    "wolfram"
+    "wolfram",
+    "W heavy alloy",
+    "WHA"
   ],
   "SiC/SiC": [
     "SiC/SiC",
     "SiCf/SiC",
     "SiC-SiC composite",
     "silicon carbide composite",
-    "SiC fiber reinforced SiC"
+    "SiC fiber reinforced SiC",
+    "SiC/SiC composites"
   ],
   "vanadium alloy": [
     "vanadium alloy",
     "V-4Cr-4Ti",
-    "V alloy"
+    "V alloy",
+    "vanadium-base alloy"
   ],
   "beryllium": [
     "beryllium",
-    "Be"
+    "Be",
+    "Be pebble",
+    "beryllide",
+    "Be12Ti"
   ],
   "CuCrZr": [
     "CuCrZr",
     "copper-chromium-zirconium",
+    "Cu-Cr-Zr",
     "CuNiBe",
-    "copper alloy"
+    "copper alloy",
+    "Cu-alloy",
+    "GlidCop",
+    "GlidCop AL-15"
   ],
   "Pb-Li eutectic": [
     "Pb-Li",
@@ -53,12 +70,15 @@
     "Pb-15.7Li",
     "lead-lithium",
     "PbLi eutectic",
-    "liquid Pb-Li"
+    "liquid Pb-Li",
+    "eutectic Pb-Li",
+    "PbLi"
   ],
   "Li4SiO4": [
     "Li4SiO4",
     "lithium orthosilicate",
-    "Li4SiO4 pebbles"
+    "Li4SiO4 pebbles",
+    "lithium silicate"
   ],
   "Li2TiO3": [
     "Li2TiO3",
@@ -69,13 +89,18 @@
     "austenitic stainless steel",
     "316L",
     "316L(N)",
+    "316L(N)-IG",
     "AISI 316",
+    "SS316",
+    "SS316L",
     "type 316 stainless steel"
   ],
   "niobium alloy": [
     "niobium alloy",
     "Nb-1Zr",
-    "Nb alloy"
+    "Nb alloy",
+    "Nb3Sn",
+    "NbTi"
   ],
   "tantalum alloy": [
     "tantalum alloy",
@@ -84,16 +109,37 @@
   ],
   "molybdenum alloy": [
     "molybdenum alloy",
-    "Mo alloy"
+    "Mo alloy",
+    "TZM",
+    "TZM alloy"
   ],
   "nickel superalloy": [
     "nickel superalloy",
     "Ni-based superalloy",
-    "nickel-based alloy"
+    "nickel-based alloy",
+    "Inconel",
+    "Inconel 718",
+    "Inconel 625"
   ],
   "flibe": [
     "FLiBe",
     "Li2BeF4",
-    "molten salt coolant"
+    "molten salt coolant",
+    "2LiF-BeF2",
+    "FLiNaBe"
+  ],
+  "liquid lithium": [
+    "liquid lithium",
+    "pure Li",
+    "liquid Li",
+    "lithium flow",
+    "lithium wall"
+  ],
+  "high entropy alloys": [
+    "high-entropy alloy",
+    "high entropy alloy",
+    "HEA",
+    "RHEA",
+    "refractory high-entropy alloy"
   ]
 }
