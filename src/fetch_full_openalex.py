@@ -36,7 +36,6 @@ TEI = {"tei": "http://www.tei-c.org/ns/1.0"}
 SECTION_KEYWORDS = {
     "results": ["result"],
     "conclusions": ["conclusion", "concluding", "summary"],
-    # Secciones típicas de artículos tipo Roadmap / revisión
     "roadmap": ["status", "challenge", "advances in science"],
 }
 
