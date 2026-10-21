@@ -1,12 +1,9 @@
 """
 reconstruct_abstracts.py
 
-Lee data/raw/papers_raw.json (la salida de fetch_openalex.py), reconstruye
-el texto plano de cada abstract a partir de su abstract_inverted_index,
-y guarda un JSON procesado más simple en data/processed/papers.json
+Lee data/raw/papers_raw.json, reconstruye
+el texto plano de cada abstract a partir de su abstract_inverted_index
 
-Uso:
-    python reconstruct_abstracts.py
 """
 
 import json
@@ -19,9 +16,7 @@ OUTPUT_PATH = Path("data/processed/papers.json")
 def reconstruct_abstract(inverted_index: dict) -> str:
     """
     Convierte un abstract_inverted_index de OpenAlex en texto plano.
-
-    inverted_index tiene la forma {"palabra": [pos1, pos2, ...], ...}
-    porque una misma palabra puede aparecer varias veces en el abstract.
+    {"palabra": [pos1, pos2, ...], ...}
     """
     if not inverted_index:
         return ""

@@ -4,12 +4,7 @@ fetch_fulltext.py
 Para los papers de data/processed/papers.json:
   1. Consulta a OpenAlex cuáles tienen TEI XML (GROBID) disponible (gratis, es metadata).
   2. Descarga el XML de esos papers (cuesta créditos) y lo guarda en data/raw/fulltext_xml/.
-  3. Extrae las secciones Results / Conclusions y guarda data/processed/fulltext.json.
-
-Uso:
-    set OPENALEX_API_KEY=tu_clave            (Windows)   /   export OPENALEX_API_KEY=tu_clave
-    python fetch_fulltext.py --check         # solo cuenta cuántos tienen XML, no gasta créditos
-    python fetch_fulltext.py                 # descarga y extrae
+  3. Extrae las secciones y guarda.
 """
 from __future__ import annotations
 

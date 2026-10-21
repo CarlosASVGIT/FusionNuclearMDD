@@ -19,7 +19,6 @@ from pathlib import Path
 
 import requests
 
-# --- Configuración ---
 MAX_PAPERS = 500          # cuántos papers quieres en total
 PER_PAGE = 100            # máximo permitido por OpenAlex
 
@@ -59,7 +58,7 @@ def fetch_papers(max_papers: int) -> dict:
     """Recorre las páginas hasta juntar max_papers o quedarse sin resultados."""
     results = []
     total_disponible = None
-    cursor = "*"  # valor inicial que pide OpenAlex para empezar a paginar
+    cursor = "*"
 
     while cursor and len(results) < max_papers:
         data = fetch_page(cursor)
@@ -74,7 +73,7 @@ def fetch_papers(max_papers: int) -> dict:
         print(f"  descargados {len(results)} / {min(max_papers, total_disponible)}")
 
         cursor = meta.get("next_cursor")  # None cuando ya no hay más páginas
-        time.sleep(0.2)                   # pausa corta para no saturar la API
+        time.sleep(0.2)                   # pausa no saturar
 
     return {
         "meta": {"count": total_disponible, "downloaded": len(results[:max_papers])},
