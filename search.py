@@ -108,9 +108,79 @@ class MaterialSearchEngine:
     )
     return df.head(top_k)
 
+  # Material Find & Search
+  def _find_material(self, query: str):
+    """Identifica si la consulta corresponde a un material."""
+
+    query_lower = query.strip().casefold()
+
+    for material in self.materials:
+      if material.casefold() == query_lower:
+        return material
+
+    return None
+
+  def search_material(self, query: str, top_k: int = 5):
+    """Devuelve las propiedades y aplicaciones más relevantes
+    de un material."""
+
+    material = self._find_material(query)
+
+    if material is None:
+      print(f"No se encontró el material: '{query}'")
+      return pd.DataFrame(), pd.DataFrame()
+
+    # Obtener la fila correspondiente al material
+    material_index = self.materials.index(material)
+    scores = self.matrix[material_index, :]
+
+    properties = []
+    applications = []
+
+    # Recorrer las características del material
+    for i, feature in enumerate(self.features):
+
+      if scores[i] <= 0:
+        continue
+
+      category, _, name = feature.partition(":")
+
+      result = {
+          "Caracteristica": name,
+          "Relevance_Score": scores[i]
+      }
+
+      if category == "property":
+        properties.append(result)
+
+      elif category == "application":
+        applications.append(result)
+
+    # Crear DataFrames
+    df_properties = pd.DataFrame(properties)
+    df_applications = pd.DataFrame(applications)
+
+    # Ordenar propiedades por relevancia
+    if not df_properties.empty:
+      df_properties = df_properties.sort_values(
+          by="Relevance_Score",
+          ascending=False
+      ).head(top_k).reset_index(drop=True)
+
+    # Ordenar aplicaciones por relevancia
+    if not df_applications.empty:
+      df_applications = df_applications.sort_values(
+          by="Relevance_Score",
+          ascending=False
+      ).head(top_k).reset_index(drop=True)
+
+    return df_properties, df_applications
 
 def main():
-  engine = MaterialSearchEngine(VECTORS_PATH, DICTIONARIES_DIR)
+  engine = MaterialSearchEngine(
+      VECTORS_PATH,
+      DICTIONARIES_DIR
+  )
 
   print("=" * 65)
   print(" SYSTEM: BÚSQUEDA Y RANKING DE MATERIALES PARA FUSIÓN NUCLEAR")
@@ -118,16 +188,54 @@ def main():
 
   while True:
     query = input(
-        '\nIngrese requerimiento/aplicación/propiedad (o "exit" para salir): '
-    )
+        '\nIngrese material, aplicación o propiedad '
+        '(o "exit" para salir): '
+    ).strip()
+
     if query.lower() in {"exit", "salir"}:
       break
 
-    results = engine.search(query, top_k=5)
+    if not query:
+      continue
 
-    if not results.empty:
-      print(f"\n🏆 TOP 5 MATERIALES PARA: '{query}'\n")
-      print(results.to_string(index=False))
+    material = engine._find_material(query)
+
+    # Búsqueda de material -> propiedades y aplicaciones
+    if material is not None:
+
+      properties, applications = engine.search_material(
+          material,
+          top_k=5
+      )
+
+      print(f"\nMATERIAL: {material}")
+      print(
+          f"Total de artículos: "
+          f"{engine.paper_counts.get(material, 0)}"
+      )
+
+      print("\nTOP 5 PROPIEDADES MÁS RELEVANTES\n")
+
+      if not properties.empty:
+        print(properties.to_string(index=False))
+      else:
+        print("No se encontraron propiedades registradas.")
+
+      print("\nTOP 5 APLICACIONES MÁS RELEVANTES\n")
+
+      if not applications.empty:
+        print(applications.to_string(index=False))
+      else:
+        print("No se encontraron aplicaciones registradas.")
+
+    # Búsqueda de propiedades y aplicaciones -> materiales
+    else:
+
+      results = engine.search(query, top_k=5)
+
+      if not results.empty:
+        print(f"\nTOP 5 MATERIALES PARA: '{query}'\n")
+        print(results.to_string(index=False))
 
 
 if __name__ == "__main__":
